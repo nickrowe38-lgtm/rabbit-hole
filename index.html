@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rabbit Hole</title>
+<meta name="claude:search" content="A web discovery page in the spirit of StumbleUpon. Press one big button to open a random interesting website, then rate it thumbs up or down so later picks lean toward what you like. Choose interests, add your own sites and look back at favorites. Illustrated with a white rabbit in a meadow burrow. Includes thousands of pages saved from StumbleUpon in 2009 to 2012, hand-picked oddities, web comics and tens of thousands of personal sites. Also: random website button, stumble button, site roulette.">
+<meta name="description" content="Press one button and land somewhere new on the internet: 50,000 odd, clever and forgotten websites, including thousands of pages from the original StumbleUpon.">
+<link rel="canonical" href="https://therabbitearsproject-stack.github.io/rabbit-hole/">
+<meta property="og:title" content="Rabbit Hole">
+<meta property="og:description" content="One button. Somewhere new on the internet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Chango&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#ffd3b8;--grass:#2f7a45;--soil:#4a2433;--deep:#2c121d;--paper:#fff6ec;--ink:#2c121d;--carrot:#ff6b1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--soil);color:var(--paper);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Chango,Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:28px}
+button,input,select{font:inherit}
+button,a.btn{min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{max-width:1000px;margin:auto;padding:44px 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.scene{position:relative;background:var(--sky);color:var(--ink);height:clamp(350px,44vw,430px);overflow:hidden}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene div{position:relative;text-align:center;padding:22px 16px 0}
+.scene h1{font-size:clamp(34px,6vw,52px)}
+.scene p{margin:6px auto 0;max-width:22em;font-size:16px;font-weight:700}
+#rab.hop{animation:hop 1s ease-in-out}
+@keyframes hop{0%{transform:none}18%{transform:translateY(-34px)}50%,65%{transform:translateY(190px)}100%{transform:none}}
+</style>
+<header class="scene">
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc09f"/><stop offset="1" stop-color="#ffe6cf"/></linearGradient>
+<clipPath id="c"><path d="M400 0H800V368A190 40 0 0 1 410 368H400Z"/></clipPath></defs>
+<path fill="url(#s)" d="M0 0h1200v430H0z"/>
+<circle cx="880" cy="170" r="62" fill="#fff3e2"/>
+<path fill="#e8a58a" d="M0 260Q160 170 330 235T640 215T930 225T1200 190V430H0Z"/>
+<path fill="#7fa866" d="M0 300Q220 215 430 285T820 270T1200 255V430H0Z"/>
+<path fill="#2f7a45" d="M0 350Q300 285 600 318T1200 325V430H0Z"/>
+<path fill="#256338" d="M0 392Q300 345 600 372T1200 372V430H0Z"/>
+<ellipse cx="600" cy="368" rx="212" ry="52" fill="#6b3a45"/>
+<ellipse cx="600" cy="368" rx="190" ry="40" fill="#2c121d"/>
+<g clip-path="url(#c)"><g id="rab">
+<path d="M556 268C520 210 522 142 545 136C574 130 588 200 588 262Z" fill="#fff"/>
+<path d="M561 256C540 212 538 164 549 160C564 160 574 212 576 256Z" fill="#ffb3a4"/>
+<path d="M614 262C612 200 634 134 660 144C682 154 676 216 644 270Z" fill="#fff"/>
+<path d="M624 256C626 210 642 162 655 168C666 176 656 220 640 258Z" fill="#ffb3a4"/>
+<path d="M532 420C520 340 540 252 600 252S680 340 668 420Z" fill="#fff"/>
+<path d="M600 252C660 252 680 340 668 420H632C654 350 640 280 600 252Z" fill="#ead9dc"/>
+<ellipse cx="575" cy="306" rx="8" ry="11" fill="#2c121d"/><ellipse cx="625" cy="306" rx="8" ry="11" fill="#2c121d"/>
+<circle cx="578" cy="302" r="3" fill="#fff"/><circle cx="628" cy="302" r="3" fill="#fff"/>
+<path d="M592 324h16l-8 9z" fill="#ff8d78"/><path d="M600 333v7M600 340q-9 8-16 1M600 340q9 8 16 1" stroke="#2c121d" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+</g></g>
+<path d="M388 368A212 52 0 0 0 812 368L790 368A190 40 0 0 1 410 368Z" fill="#6b3a45"/>
+<path d="M0 422Q300 404 600 422T1200 420V430H0Z" fill="#4a2433"/>
+<g stroke="#4f9a57" stroke-width="6" stroke-linecap="round"><path d="M372 372l-10-28M380 370l4-34M392 372l14-24M822 374l-12-26M832 372l4-34M842 374l14-26M250 372l-6-24M258 372l8-24M960 368l-8-24M968 368l6-26"/></g>
+</svg>
+<div><h1>Rabbit Hole</h1><p>One button. Somewhere new.</p></div>
+</header>
+
+<style>
+.hole{background:linear-gradient(90deg,transparent,var(--deep) 14%,var(--deep) 86%,transparent);max-width:760px;margin:auto;padding:26px 20px 40px;text-align:center}
+#jump{display:flex;align-items:center;justify-content:center;max-width:440px;margin:auto;min-height:84px;border-radius:42px;background:var(--carrot);color:var(--deep);font:400 30px/1 Chango,Nunito,sans-serif;text-decoration:none;box-shadow:0 8px 0 #a83c05;transition:transform .1s,box-shadow .1s}
+#jump:active{transform:translateY(6px);box-shadow:0 2px 0 #a83c05}
+#jump:not([href]){opacity:.45;pointer-events:none}
+#src{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:560px;margin:28px auto 0}
+#src button{border:2px solid #b98a96;border-radius:24px;background:none;color:var(--paper);font-weight:800;font-size:15px;padding:6px 14px}
+#src button[aria-pressed=true]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+#note{margin:16px 0 0;font-size:15px}
+.card{background:var(--paper);color:var(--ink);border-radius:22px;padding:22px;margin:26px auto 0;max-width:520px;text-align:left}
+.card h2{font-size:26px;overflow-wrap:anywhere}
+.card p{margin:8px 0 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row button{flex:1 1 140px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:14px;font-weight:800;padding:8px 12px;display:flex;gap:8px;align-items:center;justify-content:center}
+.row button svg{width:22px;height:22px;fill:currentColor}
+.row button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.card .again{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:12px}
+.card a,.card .plain{color:var(--ink);font-weight:700;text-decoration:underline;background:none;border:0;padding:0;min-height:44px;display:inline-flex;align-items:center}
+</style>
+<main>
+<section class="hole">
+<a id="jump" target="_blank" rel="noopener noreferrer">Jump in</a>
+<div id="src" role="group" aria-label="Where to jump"><button data-s="all">Everything</button><button data-s="old">StumbleUpon originals</button><button data-s="find">Hand-picked</button><button data-s="blog">Personal sites</button><button data-s="new">Nick's picks</button><button data-s="mine" hidden>Your adds</button></div>
+<p id="note" role="status">Your next stop is picked and hidden.</p>
+<div id="card" class="card" aria-live="polite"><h2>Where will you land?</h2><p style="margin-bottom:0">Each jump opens a site in a new tab. Come back here to rate it, and the rabbit learns what you like.</p></div>
+</section>
+
+<style>
+.ints{background:var(--grass)}
+.ints .top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.link{background:none;border:0;color:inherit;font-weight:800;text-decoration:underline}
+#cats{display:flex;flex-wrap:wrap;gap:10px}
+#cats button{border:2px solid var(--paper);border-radius:24px;background:none;color:var(--paper);font-weight:800;padding:6px 16px}
+#cats button[aria-pressed=true]{background:var(--paper);color:#17452a}
+</style>
+<section class="ints"><div class="in"><div class="top"><h2>What are you into?</h2><button class="link" id="all">Select all</button></div><div id="cats"></div><button class="link" id="mat" aria-pressed="false" style="margin-top:16px"></button></div></section>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+input,select{min-height:48px;font-size:16px;border:2px solid #b98a96;border-radius:12px;background:var(--paper);color:var(--ink);padding:8px 12px;width:100%}
+.bar input{flex:2 1 220px}.bar select{flex:1 1 160px}
+#list{list-style:none;margin:0;padding:0}
+#list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;border-top:1px solid #7a4a5a}
+#list a{color:#ffd3b8;font-weight:800;font-size:18px;overflow-wrap:anywhere}
+#list span{display:block;font-size:15px}
+#list button{background:none;border:2px solid #b98a96;color:var(--paper);border-radius:12px;padding:4px 14px;font-weight:700}
+</style>
+<section><div class="in"><h2>Your burrow</h2>
+<div class="bar"><input id="find-site" type="search" placeholder="Search sites" aria-label="Search sites"><select id="show-list" aria-label="Which sites to show"><option value="liked">Liked</option><option value="seen">Visited</option><option value="added">Added by you</option><option value="hidden">Hidden</option><option value="all">Every site</option></select></div>
+<ul id="list"></ul></div></section>
+
+<style>
+.add{background:var(--sky);color:var(--ink)}
+.add :focus-visible{outline-color:var(--ink)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:18px;align-items:end}
+label{font-weight:800;display:grid;gap:4px}
+form button{border:0;border-radius:14px;background:var(--ink);color:var(--paper);font-weight:800;min-height:48px;padding:8px 20px}
+footer a{color:#ffd3b8}
+footer{max-width:760px;margin:auto;padding:26px 20px 40px;text-align:center;font-size:15px}
+</style>
+<section class="add"><div class="in"><h2>Add a site to the hole</h2>
+<form id="addform"><label>Web address<input id="new-url" inputmode="url" autocapitalize="none" placeholder="example.com" required></label><label>Name<input id="new-title" required maxlength="80"></label><label>Interest<select id="new-topic"></select></label><button>Add site</button></form>
+<p id="addmsg" role="status"></p></div></section>
+</main>
+<footer><p>Every jump leads to a site someone else runs. We don't control or check them, so look before you click, and don't hand this to kids unsupervised.</p><p id="foot"></p><p>StumbleUpon originals recovered from the Wayback Machine by <a href="https://github.com/JakeSteam/StumbleUpon-extract" target="_blank" rel="noopener noreferrer">Jake Lee</a>. Personal sites, comics and small channels from <a href="https://github.com/kagisearch/smallweb" target="_blank" rel="noopener noreferrer">Kagi Small Web</a>. Hand-picked sites from lists by <a href="https://github.com/thirstyeggplant/awesome-websites-to-explore" target="_blank" rel="noopener noreferrer">thirstyeggplant</a>, <a href="https://github.com/scriptex/awesome-useless-websites" target="_blank" rel="noopener noreferrer">scriptex</a>, <a href="https://github.com/mattiasgeniar/awesome-websites" target="_blank" rel="noopener noreferrer">mattiasgeniar</a>, <a href="https://github.com/monapdx/Awesome-Weird-Web" target="_blank" rel="noopener noreferrer">monapdx</a>, <a href="https://github.com/radiovisual/awesome-interactive" target="_blank" rel="noopener noreferrer">radiovisual</a>, <a href="https://github.com/blob42/awesome-explorables" target="_blank" rel="noopener noreferrer">blob42</a>, <a href="https://github.com/terkelg/awesome-creative-coding" target="_blank" rel="noopener noreferrer">terkelg</a>, <a href="https://github.com/leereilly/games" target="_blank" rel="noopener noreferrer">leereilly</a>, <a href="https://github.com/instax-dutta/awesome-browser-games" target="_blank" rel="noopener noreferrer">instax-dutta</a>, <a href="https://github.com/flisk-sh/awesome-browser-games" target="_blank" rel="noopener noreferrer">flisk-sh</a> and <a href="https://github.com/AndrewRober/awesome-games" target="_blank" rel="noopener noreferrer">AndrewRober</a>. Not affiliated with StumbleUpon.</p><p>Made by Nick Rowe.</p></footer>
+
+<script>
+{
+const C=['Live Earth','Maps and places','Space and science','Data and facts','Books and archives','Art and design','Music and sound','Handy tools','Internet secrets','Learning','Everyday life','Funny stuff','Weird and wonderful','Videos and film','Games','Photography','Cats','Personal sites','News and politics','Business','Sports','Health'];
+// name|address|interest number|description
+const RAW=`Zoom Earth|zoom.earth|0|Live satellite imagery of the whole planet
+Flightradar24|www.flightradar24.com|0|Every plane in the sky right now
+MarineTraffic|www.marinetraffic.com|0|Ships crossing the oceans in real time
+Windy|www.windy.com|0|A live, flowing map of wind and storms
+LightningMaps|www.lightningmaps.org|0|Lightning strikes as they happen
+USGS Earthquakes|earthquake.usgs.gov/earthquakes/map/|0|Recent earthquakes around the world
+Submarine Cable Map|www.submarinecablemap.com|1|The undersea cables that carry the internet
+Global Forest Watch|www.globalforestwatch.org|0|Forest loss seen from space
+Worldometer|www.worldometers.info|3|World statistics ticking up live
+Internet Live Stats|www.internetlivestats.com|3|Live counts of what the internet is doing
+The True Size|thetruesize.com|1|Drag countries around to see how big they really are
+Old Maps Online|www.oldmapsonline.org|1|Maps from centuries ago
+David Rumsey Map Collection|www.davidrumsey.com|1|A huge library of historical maps
+OpenStreetMap|www.openstreetmap.org|1|The world map drawn by volunteers
+WindowSwap|www.window-swap.com|1|Look out of a stranger's window
+Virtual Vacation|virtualvacation.us|1|Walk through a city from your chair
+MapCrunch|www.mapcrunch.com|1|Teleport to a random spot on Earth
+Atlas Obscura|www.atlasobscura.com|1|The world's strangest places
+Neal.fun|neal.fun|9|Playful interactive experiments
+The Scale of the Universe|htwins.net/scale2/|2|Zoom from the smallest things to the largest
+NASA's Eyes|eyes.nasa.gov|2|The solar system in 3D
+Stellarium Web|stellarium-web.org|2|Tonight's sky in your browser
+Astronomy Picture of the Day|apod.nasa.gov/apod/astropix.html|2|A new space image every day
+NASA Images|images.nasa.gov|2|NASA's photo and video archive
+The Pudding|pudding.cool|3|Essays told through data and pictures
+Our World in Data|ourworldindata.org|3|How the world is changing, in charts
+Gapminder|www.gapminder.org|3|Test what you think you know about the world
+Information Is Beautiful|informationisbeautiful.net|3|Complex data made lovely
+World Bank Open Data|data.worldbank.org|3|Numbers on every country
+TurkStat|data.tuik.gov.tr|3|Turkey's official statistics
+Internet Archive|archive.org|4|Millions of old books, films and programs
+Project Gutenberg|www.gutenberg.org|4|Free classic ebooks
+Open Library|openlibrary.org|4|Aiming for a page for every book
+Library of Congress|www.loc.gov|4|America's digital archive
+Europeana|www.europeana.eu|4|Europe's cultural heritage
+Digital Public Library of America|dp.la|4|Collections from libraries across the US
+Google Arts & Culture|artsandculture.google.com|5|Tour museums from home
+Rijksmuseum|www.rijksmuseum.nl/en|5|Dutch masterpieces up close
+WikiArt|www.wikiart.org|5|An encyclopedia of paintings
+The Public Domain Review|publicdomainreview.org|4|Forgotten visual treasures
+Open Culture|www.openculture.com|9|Free culture and education, collected
+The Met Collection|www.metmuseum.org/art/collection|5|The Met's art, open to browse
+Musicmap|musicmap.info|6|The family tree of music genres
+Radiooooo|radiooooo.com|6|Pick a country and a decade, then listen
+Listen to Wikipedia|listen.hatnote.com|6|Wikipedia edits turned into sound
+Random Wikipedia article|en.wikipedia.org/wiki/Special:Random|9|A different article every time
+Time and Date|www.timeanddate.com|2|Sunrises, eclipses and clocks
+ScienceDaily|www.sciencedaily.com|2|Fresh science news
+arXiv|arxiv.org|2|Scientific papers before publication
+Observable|observablehq.com|3|Data visuals with live code
+NotebookLM|notebooklm.google.com|7|Turns documents into a podcast
+Photopea|www.photopea.com|5|A full photo editor in your browser
+remove.bg|www.remove.bg|7|Cuts the background out of a photo
+TinyWow|tinywow.com|7|A drawer full of free file tools
+Skiplagged|skiplagged.com|10|Finds cheaper flight routes
+NUKEMAP|nuclearsecrecy.com/nukemap/|2|A historian's map of nuclear blast sizes
+LittleSis|littlesis.org|8|Who is connected to whom among the powerful
+This Person Does Not Exist|thispersondoesnotexist.com|8|Faces made up by AI
+Cleanup.pictures|cleanup.pictures|7|Erase objects from photos
+OSINT Framework|osintframework.com|8|A map of open research tools
+Have I Been Pwned|haveibeenpwned.com|8|See if your data has leaked
+Temp Mail|temp-mail.org|8|A disposable email address
+VirusTotal|www.virustotal.com|8|Scan files and links for threats
+BrowserLeaks|browserleaks.com|8|What websites can tell about you
+Ninite|ninite.com|7|Install all your PC apps at once
+Just the Recipe|www.justtherecipe.com|10|The recipe without the life story
+Radio Garden|radio.garden|6|Spin the globe and hear local radio
+Wolfram Alpha|www.wolframalpha.com|9|Works out maths and facts
+DuckDuckGo|duckduckgo.com|8|Search without tracking
+Supercook|www.supercook.com|10|Recipes from what's in your fridge
+MuscleWiki|musclewiki.com|10|Tap a muscle, see the exercises
+CloudConvert|cloudconvert.com|7|Turn one file type into another
+GetHuman|gethuman.com|10|How to reach a real person
+ToS;DR|tosdr.org|8|Terms of service, made short
+Open Source Alternative|www.opensourcealternative.to|7|Free swaps for paid software
+Jotform|www.jotform.com|7|Build forms without code
+RemovePaywall|www.removepaywall.com|8|Looks for archived copies of articles
+Rocket|www.rocket.new|7|Describe an app and get one
+Forvo|forvo.com|9|Real people pronouncing words
+DrawCharts|drawcharts.xyz|7|Turns text into charts
+What AI Can Do Today|whataicandotoday.com|7|Find an AI for a task
+OneLook|www.onelook.com|9|Find a word from its description
+I Have No TV|ihavenotv.com|9|Free documentaries
+Mind the Graph|mindthegraph.com|5|Make scientific figures
+Unpaywall|unpaywall.org|9|Legal free copies of research papers
+OpenCorporates|opencorporates.com|8|Look up almost any company
+FlowCV|flowcv.com|7|A resume with no watermark
+Cobalt|cobalt.tools|7|A clean media downloader
+Pexels|www.pexels.com|5|Free stock photos and video
+Perchance|perchance.org|7|Random generators made by everyone
+CS50|cs50.harvard.edu/x/|9|Harvard's famous computer science course
+MIT OpenCourseWare|ocw.mit.edu|9|Whole MIT classes, free
+Wayback Machine|web.archive.org|4|Visit websites as they used to be
+Smallpdf|smallpdf.com|7|Edit and merge PDFs
+Coolors|coolors.co|5|Color palettes at a tap
+Fontjoy|fontjoy.com|5|Font pairs picked by AI
+Pixlr|pixlr.com|5|An online photo editor
+Elements of AI|www.elementsofai.com|9|A free introduction to AI`;
+let O=[],F=[],B=[],ALL=null,src='all',mature=false;
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const idOf=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,100);
+const BASE=RAW.split('\n').map(l=>{const[t,u,c,d]=l.split('|');return{id:idOf(u),t,u:'https://'+u,c:+c,d}});
+const load=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+// S: per-site record {seen,r:1|-1|0,dead,site?,gone?,m}
+let S=load('rh-state',{}),on=new Set(load('rh-cats',C.map((_,i)=>i))),cur=null,next=null,col=null,chain=Promise.resolve();
+const sites=()=>ALL||(ALL=[...BASE,...O,...F,...B,...Object.entries(S).filter(([,v])=>v.site&&!v.gone&&/^https:\/\//.test(v.site.u)).map(([id,v])=>({id,...v.site,mine:1,k:'mine'}))]);
+const rec=id=>S[id]||{};
+const had=load('rh-n',load('rh-v2',0)?17:11);for(let i=had;i<C.length;i++)on.add(i);keep('rh-cats',[...on]);keep('rh-n',C.length);
+src=load('rh-src','all');if(src==='both')src='all';mature=load('rh-mature',false);
+const push=id=>{if(col){const v=S[id];chain=chain.then(()=>col.doc(id).set(v)).catch(()=>{$('foot').textContent='That change was kept on this device but could not sync.'})}};
+const save=(id,p)=>{if(p.site||p.gone)ALL=null;S[id]={...rec(id),...p,m:Date.now()};keep('rh-state',S);push(id)};
+const pool=()=>sites().filter(s=>(src==='all'||src===(s.k||'new'))&&(on.has(s.c)||src==='blog')&&(mature||!s.m)&&!(rec(s.id).r<0)&&!rec(s.id).dead);
+function pick(){
+  let p=pool().filter(s=>s.id!==cur);const fresh=p.filter(s=>!rec(s.id).seen);if(fresh.length)p=fresh;
+  // choose the source first, so the biggest list does not drown the others
+  if(src==='all'){const g={};for(const s of p)(g[s.k||'new']??=[]).push(s);const W={new:1,mine:1,old:3,find:3,blog:2},ks=Object.keys(g);let y=Math.random()*ks.reduce((a,k)=>a+W[k],0);const k=ks.find(k=>(y-=W[k])<=0);if(k)p=g[k]}
+  const w={};for(const s of sites()){const r=rec(s.id).r;if(r)w[s.c]=(w[s.c]||0)+r}
+  const ws=p.map(s=>Math.min(4,Math.max(.25,1+.5*(w[s.c]||0))));
+  let x=Math.random()*ws.reduce((a,b)=>a+b,0);next=p.find((_,i)=>(x-=ws[i])<=0)||p[0]||null;
+  if(next)$('jump').href=next.u;else $('jump').removeAttribute('href');
+  $('note').textContent=!next?'Nothing left to pick from. Turn on another interest below.':fresh.length?`Your next stop is picked and hidden. ${fresh.length.toLocaleString()} still unexplored.`:'You have seen everything here, so these are repeat visits.';
+}
+const up='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zM8 21V10l5-8c2 0 3 1.500 2.500 3.500L14.500 9H20c1.500 0 2.300 1.200 2 2.500l-2 8c-.3 1-1 1.500-2 1.500z"/></svg>',down=up.replace('<svg','<svg style="transform:rotate(180deg)"');
+function card(){
+  const s=sites().find(x=>x.id===cur);if(!s)return;const r=rec(cur);
+  $('card').innerHTML=`<h2>${esc(s.t)}</h2><p>${esc(s.d||'Added by you')}. ${esc(C[s.c])}.${s.k==='old'&&!s.yt?' Opens the saved copy from back then, which can take a moment.':''}</p><div class="row"><button data-r="1" aria-pressed="${r.r===1}">${up}More like this</button><button data-r="-1" aria-pressed="${r.r===-1}">${down}Not for me</button></div><div class="again"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">Open it again</a>${s.live&&!s.yt?`<a href="${esc(s.live)}" target="_blank" rel="noopener noreferrer">Try the live page</a>`:''}<button class="plain" data-dead="1">${r.dead?'Undo broken link':'Link is broken'}</button></div>`;
+}
+function list(){
+  const m=$('show-list').value,q=$('find-site').value.trim().toLowerCase();
+  const L=sites().filter(s=>{const r=rec(s.id);return(m==='all'||(m==='liked'&&r.r===1)||(m==='seen'&&r.seen)||(m==='added'&&s.mine)||(m==='hidden'&&(r.r<0||r.dead)))&&(mature||!s.m)&&(!q||(s.t+' '+(s.d||'')+' '+C[s.c]).toLowerCase().includes(q))}).sort((a,b)=>(rec(b.id).seen||0)-(rec(a.id).seen||0));
+  const act=s=>m==='liked'?['unlike','Remove']:m==='hidden'?['restore','Bring back']:m==='added'?['delete','Delete']:null;
+  $('list').innerHTML=L.slice(0,60).map(s=>{const a=act(s);return`<li><div><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.t)}</a><span>${esc(s.d||C[s.c])}</span></div>${a?`<button data-a="${a[0]}" data-id="${esc(s.id)}" aria-label="${a[1]} ${esc(s.t)}">${a[1]}</button>`:''}</li>`}).join('')+(L.length>60?`<li><span>Showing 60 of ${L.length.toLocaleString()}. Search to narrow it down.</span></li>`:'')||`<li><span>${q?'No sites match that search.':{liked:'Sites you thumb up will gather here.',seen:'Nowhere yet. Press Jump in.',added:'Add your first site below.',hidden:'Nothing hidden.'}[m]}</span></li>`;
+}
+function cats(){$('cats').innerHTML=C.map((c,i)=>`<button data-c="${i}" aria-pressed="${on.has(i)}">${c}</button>`).join('')}
+const draw=()=>{const M=$('src').querySelector('[data-s=mine]');M.hidden=!sites().some(s=>s.mine);if(M.hidden&&src==='mine'){src='all';keep('rh-src',src);srcs()}pick();card();list()};
+$('jump').addEventListener('click',()=>{const s=next;if(!s)return;const g=$('rab');g.classList.remove('hop');void g.getBoundingClientRect();g.classList.add('hop');
+  setTimeout(()=>{cur=s.id;save(cur,{seen:Date.now()});draw()},0)}); // after the link has opened
+$('card').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!cur)return;const r=rec(cur);
+  save(cur,b.dataset.dead?{dead:!r.dead}:{r:r.r===+b.dataset.r?0:+b.dataset.r});draw()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.c;on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));keep('rh-cats',[...on]);pick()});
+$('all').addEventListener('click',()=>{on=new Set(C.map((_,i)=>i));keep('rh-cats',[...on]);cats();pick()});
+$('list').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;save(b.dataset.id,a==='unlike'?{r:0}:a==='restore'?{r:0,dead:false}:{gone:true});draw()});
+$('find-site').addEventListener('input',list);$('show-list').addEventListener('change',list);
+$('new-topic').innerHTML=C.map((c,i)=>`<option value="${i}">${c}</option>`).join('');
+$('addform').addEventListener('submit',e=>{e.preventDefault();let u;const v=$('new-url').value.trim();
+  try{u=new URL('https://'+v.replace(/^https?:\/\//i,''));if(!u.hostname.includes('.'))throw 0}catch{$('addmsg').textContent='That does not look like a web address. Try something like example.com.';return}
+  const id=idOf(u.href),t=$('new-title').value.trim();
+  if(sites().some(s=>s.id===id)){$('addmsg').textContent='That site is already in the hole.';return}
+  save(id,{site:{t,u:u.href,c:+$('new-topic').value},gone:false,r:0,dead:false});e.target.reset();$('addmsg').textContent=t+' is in the mix.';draw()});
+$('src').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;src=b.dataset.s;keep('rh-src',src);srcs();pick()});
+function srcs(){for(const b of $('src').children)b.setAttribute('aria-pressed',b.dataset.s===src)}
+srcs();cats();draw();
+$('mat').addEventListener('click',()=>{mature=!mature;keep('rh-mature',mature);mat();pick();list()});
+function mat(){$('mat').textContent=mature?'Mature pages are on. Turn off':'Mature pages are off. Turn on';$('mat').setAttribute('aria-pressed',mature)}
+mat();
+const mo=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const get=(f,use)=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{use(t);ALL=null;if(cur)pick();else draw();list()}).catch(()=>{$('note').textContent='Some of the sites did not load. Reload to try again.'});
+// originals.json: id, address, title, views, capture time, interest, mature
+get('originals.json',t=>O=JSON.parse(t).map(([id,u,t,v,d,c,m])=>{const yt=/^https:\/\/www\.youtube\.com\//.test(u);return{id:'su-'+id,t,c,m,k:'old',yt,live:u,u:yt?u:`https://web.archive.org/web/${d}/${u}`,d:`${v.toLocaleString()} StumbleUpon views by ${mo[d.slice(4,6)-1]} ${d.slice(0,4)}`}}))
+// finds.json: address, title, description, interest, mature
+.then(()=>get('finds.json',t=>{const h=new Set(BASE.map(s=>s.id));F=JSON.parse(t).map(([u,t,d,c,m])=>({id:'f-'+idOf(u),u,t,d:d||'Hand-picked by a stranger',c,m,k:'find'})).filter(s=>{const i=s.id.slice(2);return!h.has(i)&&h.add(i)})}))
+// blogs.txt: one address per line, ! marks sites without https
+.then(()=>get('blogs.txt',t=>B=t.split('\n').map(l=>{const n=l.replace('!','');return{id:'b-'+idOf(n),t:n.replace(/^www\./,''),u:(l[0]==='!'?'http://':'https://')+n,d:'One person\'s corner of the web',c:17,k:'blog'}})));
+$('foot').textContent='Ratings are saved in this browser.';
+(async()=>{try{
+  const[db,user]=await Promise.all([window.claude?.use('db'),window.claude?.use('user')]);if(!db||!user)return;
+  const me=await user.id();if(!me)return;const c=db.collection('data/users/'+me);let first=true;
+  c.onSnapshot(s=>{let ch=false;
+    for(const d of s.docs){const v=d.data();if((v.m||0)>(rec(d.id).m||0)){S[d.id]={...v};ch=true}}
+    if(first&&!s.metadata?.fromCache){first=false;col=c;const there=new Map(s.docs.map(d=>[d.id,d.data().m||0]));
+      for(const id in S)if((S[id].m||0)>(there.get(id)??-1))push(id);
+      $('foot').textContent='Your ratings are private and follow you to your other devices.'}
+    if(ch){keep('rh-state',S);draw()}},()=>{col=null;$('foot').textContent='Sync is unavailable. Ratings are saved in this browser.'});
+}catch{}})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
